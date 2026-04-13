@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscription Access Control</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body> 
+    <div class="main-container">
+
+        <h1>Subscription Access Control</h1>
+
+        <form id="Access-form">
+            <h2>Verify Access</h2>
+
+            <label>Did you complete the payment? (true/false):</label>
+            <input type="text" id="input-pay" placeholder="Ej: True" required>
+
+            <label>Plan ("basic" o "premium"):</label>
+            <input type="text" id="input-plan" placeholder="Ej: pemium" required>
+
+            <button type="button" onclick="verify()" >Verify Access</button>
+
+            <h3>Result:</h3>
+            <p id="resultado-acceso"></p>
+
+        </form>
+    </div>
+
+
+    <P id="resultado-acceso"></P>
+
+    <script src="js/logic.js"></script>
+</body>
+</html>
